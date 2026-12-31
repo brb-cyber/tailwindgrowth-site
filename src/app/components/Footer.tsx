@@ -1,5 +1,5 @@
 const COMPANY_LINKS = [
-  { label: 'The System', href: '/#thesystem' },
+  { label: 'The System', href: '/the-system/' },
   { label: 'How We Help', href: '/fractional-cro/' },
   { label: 'Built to Grow Sprint', href: '/growth-sprint/' },
   { label: 'About', href: '/#about' },
@@ -56,7 +56,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="footer-bottom">
-          <span>© 2026 Tailwind Growth. All rights reserved.</span>
+          <span>© {new Date().getFullYear()} Tailwind Growth. All rights reserved.</span>
           <span>Newcastle · Sydney · Australia</span>
         </div>
       </div>

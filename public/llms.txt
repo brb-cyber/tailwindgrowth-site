@@ -3,23 +3,33 @@
 
 > A people-first, AI-native B2B growth partner for ambitious founders.
 
-Tailwind Growth gives B2B services founders the AI-powered system and a seasoned growth leader to grow on their terms — handling the admin-heavy 70% of winning new work so founders can focus on high-value connection.
+Tailwind Growth helps B2B services founders grow on their terms. Founders work directly with Baidy, a senior growth leader embedded in their team, on strategy, accountability, pricing and winning new work. Between sessions, the Tailwind platform works as the 24/7 version of Baidy: it tells founders what matters most each day, connects to Claude, and handles the admin.
 
 ## Who we help
 
-Founders and owners of B2B services businesses — lawyers, accountants, engineers, designers, HR/IR practitioners, management consultants, and similar professional services firms — who have grown through referrals and word-of-mouth but hit a ceiling. They want to grow consistently without hiring a sales team, without paying a traditional marketing agency, and without long-term lock-in.
+Founders and owners of B2B services businesses — lawyers, accountants, engineers, designers, HR/IR practitioners, management consultants, and similar professional services firms — who have grown through referrals and word-of-mouth but hit a ceiling. They want to grow consistently without hiring a sales team or paying a traditional marketing agency.
 
 ## What we offer
 
-- **The system**: A repeatable, AI-native growth system that automates the grind of winning new work — prospecting, outreach, follow-up, and pipeline management.
-- **The partner**: Baidy, a seasoned growth leader embedded directly in your business for strategy, accountability, and senior support. Every client works with Baidy personally.
-- **Daily guidance**: Know exactly what to work on each day to move every opportunity forward.
-- **No lock-in**: Month-to-month. Built around how you already work.
+- **The partner**: Baidy, a seasoned growth leader embedded directly in your business for strategy, accountability, pricing and hands-on help. Every client works with Baidy personally.
+- **The system**: The 24/7 version of Baidy. It knows your pipeline, tells you what matters most today, takes on the admin-heavy 70% of winning new work, and works inside the tools you already use, including Google Workspace, Microsoft 365 and Claude.
+- **Daily guidance**: The one to three actions that will move your pipeline most, ready each day.
+- **Claude connector**: Ask Claude what to focus on today, check a deal, add a task, or bring across updates from a CRM that connects to Claude, such as HubSpot. Included in every plan; you need your own paid Claude plan. It is off until you switch it on, asks before every change, and never emails your leads.
+- **Contract**: Month-to-month if you want it, or a better rate for 12 months.
+
+## Three ways to work together
+
+- **Done by you**: Growth strategy and a monthly check-in. For founders who want a plan, and someone to keep them to it.
+- **Done with you**: Everything in Done by you, plus skills built for your business and Baidy on call between sessions. For founders who want their time back without adding headcount.
+- **Done for you**: Everything in Done with you, plus hands-on work and Baidy as extra sales and commercial capacity. For founders who are flat out with no one to drive growth.
+
+The Tailwind platform is included in all three. One-off strategy days and projects are also available.
 
 ## Key pages
 
 - [Home](https://tailwindgrowth.ai/): What Tailwind Growth is, who it helps, how it works, pricing comparison and FAQs.
-- [Fractional CRO & Growth Leader](https://tailwindgrowth.ai/fractional-cro/): The ongoing service: a fractional growth leader plus the AI-powered growth system, across the whole customer lifecycle, month to month.
+- [The Tailwind System](https://tailwindgrowth.ai/the-system/): What the platform does: daily priorities, the Claude connector, keeping your existing CRM, deal advice, capacity and pipeline forecast, weekly KPIs, targets, meeting briefs, check-ins and proposals.
+- [Fractional CRO & Growth Leader](https://tailwindgrowth.ai/fractional-cro/): The ongoing service: a fractional growth leader plus the AI-powered growth system, across the whole customer lifecycle, and the three ways to work together.
 - [Built to Grow Sprint](https://tailwindgrowth.ai/growth-sprint/): A 5-week program for B2B founders who've grown on referrals and hit a ceiling, taking them from "who are we chasing?" to a system that brings in work.
 - [Insights](https://tailwindgrowth.ai/insights/): Articles on B2B growth, client acquisition and AI for professional services founders.
 - [Why B2B founders hit a referral ceiling — and how to break through it](https://tailwindgrowth.ai/insights/referral-ceiling/): Why referral-led growth plateaus after a year or two, the signs, and the system that gets founders through.

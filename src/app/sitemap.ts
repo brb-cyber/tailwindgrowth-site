@@ -8,6 +8,7 @@ const BASE = 'https://tailwindgrowth.ai';
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: `${BASE}/`, changeFrequency: 'monthly', priority: 1 },
+    { url: `${BASE}/the-system/`, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${BASE}/fractional-cro/`, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${BASE}/growth-sprint/`, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/insights/`, changeFrequency: 'weekly', priority: 0.7 },

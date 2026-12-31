@@ -17,7 +17,15 @@ export const FRACTIONAL_CRO_FAQS = [
   },
   {
     q: 'How much time will this take each month?',
-    a: 'It depends on what you need. Some clients want a monthly strategy and accountability session. Others want embedded, retained support closer to a part-time team member. We shape the cadence around your business, not a fixed package.',
+    a: 'It depends on how you’d like to work, from a monthly check-in to weekly pipeline meetings with Baidy on call in between.',
+  },
+  {
+    q: 'What do you mean by “skills”?',
+    a: "A skill teaches Claude to do a job your way, like prepping for a meeting, writing the recap or qualifying a lead. It gets you about 80% of the way, and you add the last 20%: your thinking, judgement and voice. Baidy's rule: if you do it more than once, automate it.",
+  },
+  {
+    q: 'How is this different from a business coach?',
+    a: 'A coach asks questions and leaves the doing to you. Baidy has done the job as a Chief Revenue Officer, so you get straight answers on pricing, pipeline and deals, plus hands-on help when you want it.',
   },
   {
     q: 'How is this different from hiring a full-time CRO?',

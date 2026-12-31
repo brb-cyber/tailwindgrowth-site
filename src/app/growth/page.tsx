@@ -3,7 +3,7 @@ import { Suspense } from "react"
 import GrowthNav from "./GrowthNav"
 import Footer from "../components/Footer"
 import CtaButton from "./CtaButton"
-import FeatureJourney from "../components/FeatureJourney"
+import FeelsLike from "../components/FeelsLike"
 
 export const metadata: Metadata = {
   title: "Growth on Your Terms | Tailwind Growth",
@@ -97,34 +97,29 @@ function TrustBar() {
   )
 }
 
-// ─── Feature Journey — see ../components/FeatureJourney.tsx ──────────────────
-
 // ─── Features Grid ────────────────────────────────────────────────────────────
 
 const HERO_FEATURES = [
+  {
+    name: "Just ask Claude",
+    label: "Claude connector",
+    bg: "linear-gradient(135deg, var(--indigo) 0%, var(--pine) 100%)",
+    problem: "Too many tools already, and no appetite for entering things twice",
+    benefit: "Add a task, check a deal or plan your day from Claude, on your desktop or phone. No new system to learn.",
+  },
   {
     name: "Today's Priorities",
     label: "Prioritisation Agent",
     bg: "linear-gradient(135deg, var(--indigo) 0%, var(--indigo-700) 100%)",
     problem: "Wasting your 30-minute window between calls just working out what to do and where each deal stands",
-    benefit: "Surfaces the 3 highest-priority actions across your entire pipeline. Skip the digging, go straight to action, and always know exactly what to work on.",
-    preview: ["1. Send proposal to Apex Consulting", "2. Follow up with Northgate Co.", "3. Review onboarding for ClientX"],
+    benefit: "The one to three actions that will move your pipeline most, ready each day. Skip the digging, go straight to action.",
   },
   {
-    name: "Sales Advisor",
-    label: "AI Sales Coach",
+    name: "Deal advice",
+    label: "Sales Advisor",
     bg: "linear-gradient(135deg, var(--pine) 0%, var(--pine-400) 100%)",
     problem: "A deal has gone stuck and you are not sure what to do next. You just want a second opinion.",
     benefit: "On-demand advice, tailored to that specific lead, on the action to take today to get the opportunity moving again.",
-    preview: ["Analysing deal context...", "Recommended: Send value email", "Next step: Schedule follow-up call"],
-  },
-  {
-    name: "Automate the Grind",
-    label: "Full pipeline automation",
-    bg: "linear-gradient(135deg, var(--indigo) 0%, var(--pine) 100%)",
-    problem: "Juggling email, calendar, docs, follow-ups across separate tools means nothing is ever in one place",
-    benefit: "Integrates with Gmail, Calendar and Drive. Pre-built docs go out in one click. Automated reminders and follow-ups so nothing slips through.",
-    preview: ["Meeting brief sent", "Proposal delivered", "Follow-up scheduled"],
   },
   {
     name: "Pipeline Helper",
@@ -132,56 +127,6 @@ const HERO_FEATURES = [
     bg: "linear-gradient(135deg, var(--pine-800) 0%, var(--pine) 100%)",
     problem: "Guessing at capacity or tracking it in a spreadsheet, and waking up at 3am wondering if there is enough pipeline",
     benefit: "Full visibility of your pipeline and capacity. Proactive notifications when it is time to go out and win more work, so you never get caught short.",
-    preview: ["Next available: 14 July", "Pipeline helper: Start filling now", "3 projects in delivery"],
-  },
-]
-
-const SUPPORT_FEATURES = [
-  {
-    name: "One-Click Migration",
-    desc: "Import and migration handled for you. Sign up, share one detail from your existing CRM, and the rest is done.",
-    iconBg: "#eef2ff",
-    icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style={{ color: "#4f46e5" }}>
-        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-        <polyline points="7 10 12 15 17 10"/>
-        <line x1="12" y1="15" x2="12" y2="3"/>
-      </svg>
-    ),
-  },
-  {
-    name: "Contacts and Relationships",
-    desc: "Keep referrers, your network and past clients in one place. See when you last checked in and turn a conversation into a tracked lead in one click.",
-    iconBg: "#f0fdf4",
-    icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style={{ color: "#16a34a" }}>
-        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
-        <circle cx="9" cy="7" r="4"/>
-        <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
-        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-      </svg>
-    ),
-  },
-  {
-    name: "Help When You Need It",
-    desc: "Searchable FAQs and short how-to videos built straight into the app. Get the answer in seconds, not a support queue.",
-    iconBg: "#e0f2fe",
-    icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style={{ color: "#0284c7" }}>
-        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
-      </svg>
-    ),
-  },
-  {
-    name: "Growth Partner in Your Corner",
-    desc: "Monthly strategy and accountability sessions plus on-demand support from an experienced revenue leader. Unlock the next stage of growth without adding headcount.",
-    iconBg: "#fefce8",
-    icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style={{ color: "#ca8a04" }}>
-        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
-        <polyline points="17 6 23 6 23 12"/>
-      </svg>
-    ),
   },
 ]
 
@@ -204,7 +149,7 @@ function FeaturesGridSection() {
               <div className="growth-hero-card-preview" style={{ background: f.bg }}>
                 <span className="pv-name">{f.name}</span>
                 <div style={{ display: "flex", flexDirection: "column", gap: 7, width: "100%", maxWidth: 220, marginTop: 8 }}>
-                  {f.preview.map((line) => (
+                  {[0, 1, 2].map((line) => (
                     <div key={line} style={{ display: "flex", alignItems: "center", gap: 8 }}>
                       <div style={{ width: 6, height: 6, borderRadius: 3, background: "rgba(255,255,255,0.5)", flexShrink: 0 }} />
                       <div style={{ height: 5, borderRadius: 3, background: "rgba(255,255,255,0.3)", flex: 1 }} />
@@ -224,22 +169,7 @@ function FeaturesGridSection() {
           ))}
         </div>
 
-        <div style={{ marginTop: 48 }}>
-          <p style={{ fontSize: 13, fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--ink-500)", marginBottom: 20 }}>
-            Also included
-          </p>
-          <div className="growth-support-features">
-            {SUPPORT_FEATURES.map((f) => (
-              <div key={f.name} className="growth-support-card">
-                <div className="feature-ic" style={{ background: f.iconBg, marginBottom: 16 }} aria-hidden="true">
-                  {f.icon}
-                </div>
-                <h5>{f.name}</h5>
-                <p>{f.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
+        <a className="text-link" href="/the-system/">See everything it does &rarr;</a>
       </div>
     </section>
   )
@@ -262,7 +192,7 @@ const WHY_CARDS = [
   },
   {
     heading: "Works where you already work",
-    body: "Runs inside Gmail, Google Calendar and Drive. No new inbox to check. No new tool to learn. No copy-pasting between systems. It slots into the tools you already live in.",
+    body: "Runs inside Gmail, Google Calendar and Drive, Microsoft 365 and Claude. No new inbox to check. No new tool to learn. No copy-pasting between systems. It slots into the tools you already live in.",
     iconBg: "var(--sky-tint)",
     iconSrc: "/assets/logos/icon-fullcolour.svg",
   },
@@ -336,7 +266,7 @@ function GrowthStepsSection() {
           </span>
           <h2 style={{ margin: "16px 0 0" }}>It&apos;s as easy as.</h2>
         </div>
-        <div className="growth-why-grid" style={{ gridTemplateColumns: "repeat(3, 1fr)" }}>
+        <div className="growth-why-grid growth-why-grid--three">
           {steps.map((s) => (
             <div key={s.n} className="growth-why-card">
               <div
@@ -450,7 +380,7 @@ export default function GrowthPage() {
       <GrowthNav />
       <main>
         <HeroSection />
-        <FeatureJourney />
+        <FeelsLike />
         <FeaturesGridSection />
         <WhyTailwindSection />
         <GrowthStepsSection />

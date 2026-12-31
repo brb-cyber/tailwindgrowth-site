@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import Nav from "../components/Nav"
 import Footer from "../components/Footer"
 import Testimonials from "../components/Testimonials"
+import { ThreeWaysDetail } from "../components/ThreeWays"
 import LifecycleStepper from "./LifecycleStepper"
 import FaqSection from "./FaqSection"
 import { FRACTIONAL_CRO_FAQS } from "./faqs"
@@ -177,34 +178,22 @@ function ScopeOfEngagementSection() {
 
 // ─── How We Work Together ───────────────────────────────────────────────────────
 
-// Option 2 content: icon card grid, mirroring the /growth/ WhyTailwindSection pattern.
 const HOW_WE_WORK_CARDS = [
   {
-    heading: "What it can look like",
-    body: "Sprints on a specific problem. Monthly strategy and accountability sessions. Embedded retained support, no different to having a part-time team member. On-demand help when something comes up. Project-based work with a clear start and end. We pick whichever shape actually solves the problem in front of you.",
-    list: [
-      "Monthly sessions, or a standing cadence you set",
-      "Async support between sessions, as needed",
-      "In-person support, a few hours a week at your office",
-    ],
-    iconBg: "var(--indigo-050)",
-    iconSrc: "/assets/logos/icon-fullcolour.svg",
-  },
-  {
     heading: "Not your typical agency or consultant",
-    body: "I'm not here to hand you a slide deck and disappear. I get in the trenches with you: embedded, hands-on, doing the work alongside you. The goal is to free you up and build real capacity, with senior expertise you'd otherwise only get from a full-time hire.",
+    body: "I'm not here to hand you a slide deck and disappear, or to set you homework and leave you to it. I get in the trenches with you: embedded, hands-on, doing the work alongside you. We tackle one or two things at a time so the change sticks. The goal is to free you up and build real capacity, with senior expertise you'd otherwise only get from a full-time hire.",
     iconBg: "var(--pine-100)",
     iconSrc: "/assets/logos/icon-pine.svg",
   },
   {
     heading: "Where the Tailwind platform fits in",
-    body: "The Tailwind platform is the hygiene you need in place to grow properly, and it gives you 24/7 access to me. But the platform isn't the secret sauce. The expertise I bring to your business is.",
+    body: "It gives you 24/7 access to me. Ask it what to focus on today, from Claude or your phone, and keep working the way you do now. But the platform isn't the secret sauce. The expertise I bring to your business is.",
     iconBg: "var(--sky-tint)",
     iconSrc: "/assets/logos/icon-fullcolour.svg",
   },
   {
     heading: "Investment",
-    body: "I've been in your shoes. My priority is giving you flexibility, value and a real return on investment. Let's have a chat about how that looks for your business.",
+    body: "I've been in your shoes. My priority is giving you flexibility, value and a real return on investment. For Dan at SolveSimple, one pricing conversation before a major negotiation paid for the work, and half-year revenue is up 20% since. Let's have a chat about how that looks for your business.",
     iconBg: "var(--lime-100)",
     iconSrc: "/assets/logos/icon-pine.svg",
   },
@@ -221,11 +210,13 @@ function HowWeWorkSection() {
           </span>
           <h2 style={{ margin: "16px 0 0" }}>Whatever gets you unstuck.</h2>
           <p>
-            There&apos;s no fixed package here. We shape the engagement around what actually moves your business, not a menu you have to fit yourself into.
+            Three ways to work together, shaped around what actually moves your business.
           </p>
         </div>
 
-        <div className="growth-why-grid cro-work-cards" style={{ marginTop: 48 }}>
+        <ThreeWaysDetail />
+
+        <div className="growth-why-grid growth-why-grid--three">
           {HOW_WE_WORK_CARDS.map((card) => (
             <div key={card.heading} className="growth-why-card">
               <div className="feature-ic" style={{ background: card.iconBg, marginBottom: 16 }} aria-hidden="true">
@@ -233,13 +224,6 @@ function HowWeWorkSection() {
               </div>
               <h4>{card.heading}</h4>
               <p>{card.body}</p>
-              {card.list && (
-                <ul>
-                  {card.list.map((l) => (
-                    <li key={l}>{l}</li>
-                  ))}
-                </ul>
-              )}
             </div>
           ))}
         </div>

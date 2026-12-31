@@ -22,18 +22,9 @@ export default function Hero({ bookUrl }: { bookUrl: string }) {
             >
               Book a growth call
             </a>
-            <a className="btn btn-ghost" href="#thesystem">
+            <a className="btn btn-ghost" href="/the-system/">
               See how it works
             </a>
-          </div>
-          <div className="hero-trust">
-            <div className="avatars" aria-hidden="true">
-              <span>JD</span>
-              <span>MR</span>
-              <span>SK</span>
-              <span>+</span>
-            </div>
-            <span>Trusted by ambitious founders across Australia</span>
           </div>
         </div>
 

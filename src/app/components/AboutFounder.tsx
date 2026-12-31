@@ -26,8 +26,8 @@ export default function AboutFounder() {
           <Eyebrow>Why I built Tailwind</Eyebrow>
           <h2 className="disp">The system I wish I&apos;d had.</h2>
           <p className="founder-lead">
-            For years I built high-growth businesses and lost my weekends to the admin of
-            winning new work — chasing proposals, following up, prepping for calls.
+            For years I built high-growth businesses, and what I wanted most was someone in
+            my corner who&apos;d done it before.
           </p>
           <p className="founder-body">
             With ten things on the list, I was lucky to get through three, and sales always

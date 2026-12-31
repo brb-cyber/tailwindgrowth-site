@@ -3,7 +3,7 @@
 import { useState } from 'react';
 
 const NAV_LINKS = [
-  { label: 'The System', href: '/#thesystem' },
+  { label: 'The System', href: '/the-system/' },
   { label: 'How We Help', href: '/fractional-cro/' },
   { label: 'Built to Grow Sprint', href: '/growth-sprint/' },
   { label: 'About', href: '/#about' },

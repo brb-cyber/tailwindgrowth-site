@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://tailwindgrowth.ai'),
   title: 'Tailwind Growth — AI-Native B2B Growth Partner | Australia',
   description:
-    'Tailwind Growth is an AI-native B2B growth partner for professional services founders across Australia. The system and a fractional growth leader to win more clients — without hiring a sales team or paying an agency.',
+    'Grow on your terms. Tailwind Growth is an AI-native B2B growth partner for Australian founders: a fractional growth leader in your corner, and a system that backs you up 24/7.',
   alternates: { canonical: '/' },
   robots: { index: true, follow: true },
   openGraph: {
@@ -14,14 +14,14 @@ export const metadata: Metadata = {
     siteName: 'Tailwind Growth',
     title: 'Tailwind Growth — AI-Native B2B Growth Partner Australia',
     description:
-      "People-first, AI-native B2B growth partner for Australian founders. The system and a fractional growth leader to win more clients — without hiring a sales team.",
+      'Grow on your terms. Tailwind Growth is an AI-native B2B growth partner for Australian founders: a fractional growth leader in your corner, and a system that backs you up 24/7.',
     url: 'https://tailwindgrowth.ai/',
     images: [{ url: '/assets/images/team-office.jpg', width: 1200, height: 630, alt: 'Tailwind Growth — Grow on your terms' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Tailwind Growth — AI-Native B2B Growth Partner Australia',
-    description: 'People-first, AI-native B2B growth partner for Australian founders. Fractional growth leader + growth system.',
+    description: 'Grow on your terms. Tailwind Growth is an AI-native B2B growth partner for Australian founders: a fractional growth leader in your corner, and a system that backs you up 24/7.',
     images: ['/assets/images/team-office.jpg'],
   },
 };
@@ -36,7 +36,7 @@ const orgSchema = {
       url: 'https://tailwindgrowth.ai/',
       slogan: 'Grow on your terms',
       description:
-        'A people-first, AI-native B2B growth partner that gives ambitious founders the system and expertise to grow on their terms.',
+        'A people-first, AI-native B2B growth partner that helps ambitious founders grow on their terms, with a senior growth leader embedded in the team and a system that backs them up 24/7.',
       email: 'baidy@tailwindgrowth.ai',
       areaServed: 'AU',
       founder: { '@id': 'https://tailwindgrowth.ai/#baidy' },
@@ -81,7 +81,8 @@ const orgSchema = {
       name: 'AI-Powered B2B Growth System',
       provider: { '@id': 'https://tailwindgrowth.ai/#org' },
       description:
-        'A repeatable, AI-native growth system that automates the admin-heavy 70% of winning new work — prospecting, outreach, follow-up, and pipeline management for B2B professional services firms.',
+        'An AI-native growth system for B2B professional services firms. It sets out the one to three actions that matter most each day, connects to Claude so founders can ask questions and add tasks, and takes on the admin-heavy 70% of winning new work.',
+      url: 'https://tailwindgrowth.ai/the-system/',
       areaServed: 'AU',
       serviceType: 'B2B Growth System',
     },
@@ -91,7 +92,7 @@ const orgSchema = {
       name: 'Fractional Growth Leader & B2B Growth Partner',
       provider: { '@id': 'https://tailwindgrowth.ai/#org' },
       description:
-        'A seasoned fractional growth leader embedded in your business — strategy, accountability, and senior growth support without a full-time hire. Works directly with every client.',
+        'A seasoned fractional growth leader embedded in your business for strategy, accountability, pricing and hands-on growth support, without a full-time hire. Three ways to work together: Done by you, Done with you and Done for you. Baidy works directly with every client.',
       url: 'https://tailwindgrowth.ai/fractional-cro/',
       areaServed: 'AU',
       serviceType: 'Fractional Growth Leader',

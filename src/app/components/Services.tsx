@@ -2,22 +2,22 @@ import { Eyebrow } from './Nav';
 
 const SERVICES = [
   {
-    icon: 'vector-6',
-    title: 'A system to automate the grind',
-    description:
-      'Your AI-powered sales assistant handles the admin-heavy 70% of winning new work — so you can focus on high value connection.',
-  },
-  {
     icon: 'vector-3',
-    title: 'Daily guidance on priorities',
+    title: 'Know what matters today',
     description:
-      'Know exactly what to work on today to move every opportunity forward.',
+      'The one to three actions that will move your pipeline most, ready each day. Skip the digging. Go straight to action.',
   },
   {
-    icon: 'vector-9',
-    title: 'A senior partner in your corner',
+    icon: 'vector-5',
+    title: 'Just ask Claude',
     description:
-      'Monthly sessions with an experienced revenue leader to set strategy, stay accountable and execute — plus retained support embedded in your team.',
+      'Add a task, check a deal or plan your day from Claude, on your desktop or phone. No new system to learn.',
+  },
+  {
+    icon: 'vector-6',
+    title: 'The admin, sorted',
+    description:
+      'Meeting briefs, proposals, agreements and follow-ups, so you can focus on the conversations that win work.',
   },
 ];
 
