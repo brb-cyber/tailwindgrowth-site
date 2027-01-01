@@ -3,7 +3,7 @@
 
 > A people-first, AI-native B2B growth partner for ambitious founders.
 
-Tailwind Growth helps B2B services founders grow on their terms. Founders work directly with Baidy, a senior growth leader embedded in their team, on strategy, accountability, pricing and winning new work. Between sessions, the Tailwind platform works as the 24/7 version of Baidy: it tells founders what matters most each day, connects to Claude, and handles the admin.
+Tailwind Growth helps B2B services founders grow on their terms. Founders work directly with Baidy, a senior growth leader embedded in their business, on strategy, accountability, pricing and winning new work. Between sessions, the Tailwind platform works as the 24/7 version of Baidy: it tells founders what matters most each day, connects to Claude, and handles the admin.
 
 ## Who we help
 
@@ -19,9 +19,9 @@ Founders and owners of B2B services businesses — lawyers, accountants, enginee
 
 ## Three ways to work together
 
-- **Done by you**: Growth strategy and a monthly check-in. For founders who want a plan, and someone to keep them to it.
-- **Done with you**: Everything in Done by you, plus AI set up to do your repeat jobs (AI skills), and Baidy on call between sessions. For founders who want their time back without adding headcount.
-- **Done for you**: Everything in Done with you, plus hands-on work and Baidy as extra sales and commercial capacity. For founders who are flat out with no one to drive growth.
+- **In your corner (done by you)**: Growth strategy and a monthly check-in. For founders who want a plan, and someone to keep them to it.
+- **By your side (done with you)**: Everything from In your corner, plus AI set up to do your repeat jobs (AI skills), and Baidy on call between sessions. For founders who want their time back without adding headcount.
+- **On your team (done for you)**: Everything from By your side, plus hands-on work and Baidy as extra sales and commercial capacity. For founders who are flat out with no one to drive growth.
 
 The Tailwind platform is included in all three. One-off strategy days and projects are also available.
 

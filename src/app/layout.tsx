@@ -36,7 +36,7 @@ const orgSchema = {
       url: 'https://tailwindgrowth.ai/',
       slogan: 'Grow on your terms',
       description:
-        'A people-first, AI-native B2B growth partner that helps ambitious founders grow on their terms, with a senior growth leader embedded in the team and a system that backs them up 24/7.',
+        'A people-first, AI-native B2B growth partner that helps ambitious founders grow on their terms, with a senior growth leader embedded in the business and a system that backs them up 24/7.',
       email: 'baidy@tailwindgrowth.ai',
       areaServed: 'AU',
       founder: { '@id': 'https://tailwindgrowth.ai/#baidy' },
@@ -92,7 +92,7 @@ const orgSchema = {
       name: 'Fractional Growth Leader & B2B Growth Partner',
       provider: { '@id': 'https://tailwindgrowth.ai/#org' },
       description:
-        'A seasoned fractional growth leader embedded in your business for strategy, accountability, pricing and hands-on growth support, without a full-time hire. Three ways to work together: Done by you, Done with you and Done for you. Baidy works directly with every client.',
+        'A seasoned fractional growth leader embedded in your business for strategy, accountability, pricing and hands-on growth support, without a full-time hire. Three ways to work together: In your corner (done by you), By your side (done with you) and On your team (done for you). Baidy works directly with every client.',
       url: 'https://tailwindgrowth.ai/fractional-cro/',
       areaServed: 'AU',
       serviceType: 'Fractional Growth Leader',

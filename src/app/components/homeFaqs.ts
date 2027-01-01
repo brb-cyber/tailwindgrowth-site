@@ -4,7 +4,7 @@
 export const HOME_FAQS = [
   {
     q: "What does Tailwind Growth do?",
-    a: "Tailwind Growth is a people-first, AI-native B2B growth partner that helps founders grow on their terms. You work directly with Baidy, a senior growth leader embedded in your team, on strategy, accountability, pricing and winning new work. Between sessions, the Tailwind platform works as the 24/7 version of Baidy, telling you what matters most each day and handling the admin.",
+    a: "Tailwind Growth is a people-first, AI-native B2B growth partner that helps founders grow on their terms. You work directly with Baidy, a senior growth leader embedded in your business, on strategy, accountability, pricing and winning new work. Between sessions, the Tailwind platform works as the 24/7 version of Baidy, telling you what matters most each day and handling the admin.",
   },
   {
     q: 'Who is Tailwind Growth for?',
@@ -12,7 +12,7 @@ export const HOME_FAQS = [
   },
   {
     q: "What are the three ways to work together?",
-    a: "Done by you is a growth strategy and a monthly check-in. Done with you adds AI set up to do your repeat jobs, and Baidy on call. Done for you adds hands-on work and extra sales and commercial capacity. The Tailwind platform is included in all three, and you can move between them or add a project.",
+    a: "In your corner (done by you) is a growth strategy and a monthly check-in. By your side (done with you) adds AI set up to do your repeat jobs, and Baidy on call. On your team (done for you) adds hands-on work and extra sales and commercial capacity. The Tailwind platform is included in all three, and you can move between them or add a project.",
   },
   {
     q: "How do I grow my professional services business without hiring more staff?",
@@ -24,7 +24,7 @@ export const HOME_FAQS = [
   },
   {
     q: "Is Tailwind Growth a marketing agency, or outsourced business development?",
-    a: "Neither. Agencies focus on brand awareness and campaigns, and outsourced BD usually means someone cold calling from a script. Baidy works as an embedded member of your team, building on the relationships and reputation you already have.",
+    a: "Neither. Agencies focus on brand awareness and campaigns, and outsourced BD usually means someone cold calling from a script. Baidy works embedded in your business, building on the relationships and reputation you already have.",
   },
   {
     q: "What does 'AI-native' mean for a B2B growth partner?",
