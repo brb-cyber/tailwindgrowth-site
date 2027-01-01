@@ -8,7 +8,7 @@ export const HOME_FAQS = [
   },
   {
     q: 'Who is Tailwind Growth for?',
-    a: "Founders and owners of B2B professional services businesses — lawyers, accountants, engineers, designers, HR/IR practitioners, management consultants, and similar — who've grown through referrals but hit a ceiling, and want to grow without hiring a sales team or paying for an expensive agency.",
+    a: "Founders and owners of B2B professional services businesses — lawyers, accountants, engineers, designers, HR/IR practitioners, management consultants, and similar — who've grown through referrals but hit a ceiling, and want a more consistent pipeline without hiring a sales team or paying for an expensive agency.",
   },
   {
     q: "What are the three ways to work together?",
@@ -24,7 +24,7 @@ export const HOME_FAQS = [
   },
   {
     q: "Is Tailwind Growth a marketing agency, or outsourced business development?",
-    a: "Neither. Agencies focus on brand awareness and campaigns, and outsourced BD usually means someone cold calling from a script. Baidy works as an embedded member of your team, building on the relationships and reputation you already have. Tailwind typically costs around 10% of a Chief Revenue Officer, 20% of a business development manager and 33% of a traditional agency.",
+    a: "Neither. Agencies focus on brand awareness and campaigns, and outsourced BD usually means someone cold calling from a script. Baidy works as an embedded member of your team, building on the relationships and reputation you already have.",
   },
   {
     q: "What does 'AI-native' mean for a B2B growth partner?",
@@ -41,10 +41,6 @@ export const HOME_FAQS = [
   {
     q: "Do I need to be technical?",
     a: "Not at all. Keep working the way you do now. If you can send an email or ask a question, you can use Tailwind, and we set it up for you.",
-  },
-  {
-    q: 'What industries or businesses does Tailwind Growth work with?',
-    a: "Tailwind Growth works with founders of B2B professional services businesses — lawyers, accountants, engineers, HR and IR practitioners, management consultants, designers, and similar firms. The common thread: they have strong relationships with clients and provide expertise, have grown primarily through referrals, and want a more consistent, scalable pipeline without a traditional sales team.",
   },
   {
     q: 'How long does it take to see results?',
