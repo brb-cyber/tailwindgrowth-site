@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Nav, { Eyebrow } from '../components/Nav';
 import Footer from '../components/Footer';
 import FeatureJourney, { type JourneyItem } from '../components/FeatureJourney';
-import { ChatCrm, ChatDeal, TargetsList, WeeklyKpis } from '../components/PlatformVisuals';
+import { ChatCrm, ChatDeal, PipelineForecast, TargetsList, WeeklyKpis } from '../components/PlatformVisuals';
 
 const TITLE = 'The Tailwind System: Your 24/7 Growth Partner | Tailwind Growth';
 const DESCRIPTION =
@@ -56,7 +56,7 @@ const ITEMS: JourneyItem[] = [
   {
     heading: "See the gap before it's a gap",
     body: 'Know when your next project slot opens and when to start filling the pipeline, before you come up for air and find an empty patch ahead.',
-    img: `${SHOTS}/pipeline-forecast.png`,
+    visual: <PipelineForecast />,
   },
   {
     heading: "Know if you're on track",

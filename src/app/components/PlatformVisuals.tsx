@@ -116,3 +116,47 @@ export function TargetsList() {
     </div>
   );
 }
+
+// Six months across. Positions are percentages of that width, and "today" sits one
+// month in. No full dates, so the picture doesn't go out of date.
+const PROJECTS = [
+  { company: 'Pinnacle Advisory', label: '$18,500', from: 0, to: 57, color: 'var(--pine)' },
+  { company: 'Coastal Engineering', label: '$12,000', from: 8, to: 43, color: 'var(--indigo)' },
+  { company: 'Redpoint Group', label: '$22,000', from: 17, to: 67, color: 'var(--pine-400)' },
+  { company: 'Vertex Advisory', label: '$15,000', from: 33, to: 100, color: 'var(--ink-700)' },
+];
+const MONTHS = ['Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov'];
+
+export function PipelineForecast() {
+  return (
+    <div className="pv-card">
+      <div className="pv-bar">Pipeline forecast <span className="pv-chip">4 booked</span></div>
+      <div className="pv-forecast">
+        <div className="pv-alert">
+          <strong>Your next slot opens in 7 weeks.</strong> Start filling the pipeline now.
+        </div>
+        <div className="pv-months">
+          {MONTHS.map((m) => <span key={m}>{m}</span>)}
+        </div>
+        <div className="pv-gantt">
+          {PROJECTS.map((p) => (
+            <div key={p.company} className="pv-project">
+              <span>{p.company}<small>{p.label}</small></span>
+              <div className="pv-track">
+                <div style={{ left: `${p.from}%`, width: `${p.to - p.from}%`, background: p.color }} />
+              </div>
+            </div>
+          ))}
+          <div className="pv-lines">
+            <i className="today" style={{ left: '17%' }} />
+            <i className="slot" style={{ left: '43%' }} />
+          </div>
+        </div>
+        <div className="pv-key">
+          <span><i className="today" /> Today</span>
+          <span><i className="slot" /> Next slot opens</span>
+        </div>
+      </div>
+    </div>
+  );
+}
