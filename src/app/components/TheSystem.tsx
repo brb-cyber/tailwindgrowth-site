@@ -31,9 +31,8 @@ export default function TheSystem() {
             </div>
             <h3>The system</h3>
             <p>
-              Always know your next move. It&apos;s the 24/7 version of me: it knows your
-              pipeline, tells you what matters most today, and works inside the tools you
-              already use.
+              Purpose-built to help you win more work, with 24/7 access to me. It knows your
+              pipeline, tells you what to focus on today and takes care of the admin.
             </p>
           </div>
         </div>
