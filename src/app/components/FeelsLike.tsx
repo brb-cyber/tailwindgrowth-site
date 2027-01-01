@@ -33,7 +33,7 @@ export default function FeelsLike() {
         <div className="section-head">
           <Eyebrow>What working with Tailwind actually feels like</Eyebrow>
           <h2 className="disp">Keep working the way you do now. Just get more from it.</h2>
-          <p>The 24/7 version of me lives inside Claude, so there&apos;s nothing new to learn.</p>
+          <p>The 24/7 version of me lives inside the Tailwind platform, which plugs into your Claude, so there&apos;s no new system to learn.</p>
         </div>
         <FeatureJourney items={ITEMS} />
         <a className="text-link" href="/the-system/">See everything it does &rarr;</a>
