@@ -9,8 +9,8 @@ export default function TheSystem() {
           <h2 className="disp">Harness your tailwind.</h2>
           <p>
             Most founders are stuck choosing between hiring a salesperson they can&apos;t
-            afford and an agency that treats them like a number. You get a senior partner
-            who&apos;s in it with you, and a system that backs you up between sessions. Both built around
+            afford and an agency that treats them like a number. You get a senior partner in
+            your corner, and a system that backs you up between sessions. Both built around
             how you already work.
           </p>
         </div>
