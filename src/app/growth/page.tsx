@@ -105,7 +105,7 @@ const HERO_FEATURES = [
     label: "Claude connector",
     bg: "linear-gradient(135deg, var(--indigo) 0%, var(--pine) 100%)",
     problem: "Too many tools already, and no appetite for entering things twice",
-    benefit: "Add a task, check a deal or plan your day from Claude, on your desktop or phone. No new system to learn.",
+    benefit: "Tailwind plugs into your Claude, so you can add a task, check a deal or plan your day by asking. On your desktop or phone.",
   },
   {
     name: "Today's Priorities",

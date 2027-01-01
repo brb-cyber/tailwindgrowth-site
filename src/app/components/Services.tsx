@@ -11,7 +11,7 @@ const SERVICES = [
     icon: 'vector-5',
     title: 'Just ask Claude',
     description:
-      'Add a task, check a deal or plan your day from Claude, on your desktop or phone. No new system to learn.',
+      'Tailwind plugs into your Claude, so you can add a task, check a deal or plan your day by asking. On your desktop or phone.',
   },
   {
     icon: 'vector-6',

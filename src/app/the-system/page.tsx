@@ -35,7 +35,7 @@ const SHOTS = '/assets/screenshots';
 const ITEMS: JourneyItem[] = [
   {
     heading: 'Just ask Claude',
-    body: "Plan your day, check a deal or add a task by asking. It works on your desktop and your phone, so there's no new system to learn.",
+    body: "The Tailwind platform plugs into your Claude. Plan your day, check a deal or add a task by asking, on your desktop or your phone.",
     visual: <ChatDeal />,
   },
   {
