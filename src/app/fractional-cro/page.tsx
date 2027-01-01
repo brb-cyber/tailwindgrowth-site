@@ -193,7 +193,7 @@ const HOW_WE_WORK_CARDS = [
   },
   {
     heading: "Investment",
-    body: "I've been in your shoes. My priority is giving you flexibility, value and a real return on investment. For Dan at SolveSimple, one pricing conversation before a major negotiation paid for the work, and half-year revenue is up 20% since. Let's have a chat about how that looks for your business.",
+    body: "I've been in your shoes. My priority is giving you flexibility, value and a real return on investment. For a client, one pricing conversation before a major negotiation paid for the work, and half-year revenue is up 20% since. Let's have a chat about how that looks for your business.",
     iconBg: "var(--lime-100)",
     iconSrc: "/assets/logos/icon-pine.svg",
   },

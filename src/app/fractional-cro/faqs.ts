@@ -20,8 +20,8 @@ export const FRACTIONAL_CRO_FAQS = [
     a: 'It depends on how you’d like to work, from a monthly check-in to weekly pipeline meetings with Baidy on call in between.',
   },
   {
-    q: 'What do you mean by “skills”?',
-    a: "A skill teaches Claude to do a job your way, like prepping for a meeting, writing the recap or qualifying a lead. It gets you about 80% of the way, and you add the last 20%: your thinking, judgement and voice. Baidy's rule: if you do it more than once, automate it.",
+    q: 'What is an AI skill?',
+    a: "It's a set of instructions that teaches Claude to do a job your way, like prepping for a meeting, writing the recap or qualifying a lead. You ask, and it does the job the same way each time. It gets you about 80% of the way, and you add the last 20%: your thinking, judgement and voice. Baidy's rule: if you do it more than once, automate it.",
   },
   {
     q: 'How is this different from a business coach?',

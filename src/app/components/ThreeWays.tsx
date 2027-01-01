@@ -11,8 +11,8 @@ const WAYS = [
   {
     name: 'Done with you',
     quote: 'You want your time back, without adding headcount.',
-    includes: ['Everything in Done by you', 'Skills built for your business', 'Me on call between sessions'],
-    body: "I also build skills for your business, one or two at a time so they stick, and I'm on call between sessions. You use them in your everyday work.",
+    includes: ['Everything in Done by you', 'AI set up to do your repeat jobs', 'Me on call between sessions'],
+    body: "I also set up AI to handle the repeat jobs in your business, your way, like meeting prep, recaps and qualifying leads (we call these AI skills). We do one or two at a time so they stick. With the Tailwind platform alongside and me on call, you get more done with the team you've got.",
     changes: 'less admin, more capacity and better margins, without hiring every time you grow.',
   },
   {
@@ -21,8 +21,6 @@ const WAYS = [
     includes: ['Everything in Done with you', 'Hands-on work to get it done', 'Me as extra sales and commercial capacity'],
     body: "I also do the work with you: weekly pipeline meetings, outbound campaigns, and the dashboards that show if you're on track.",
     changes: "growth has an owner, and you're free to do the work only you can do.",
-    example:
-      'a flat-out founder with no one dedicated to growth. I run the weekly pipeline meeting, build the target lists and track the numbers, so they can stay in front of clients.',
   },
 ];
 
@@ -35,7 +33,6 @@ export function ThreeWaysDetail() {
           <h3>{w.name}</h3>
           <p>{w.body}</p>
           <p><strong>What changes:</strong> {w.changes}</p>
-          {w.example && <p><strong>For example:</strong> {w.example}</p>}
         </div>
       ))}
     </div>

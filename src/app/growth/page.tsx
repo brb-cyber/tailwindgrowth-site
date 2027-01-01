@@ -232,62 +232,6 @@ function WhyTailwindSection() {
   )
 }
 
-function GrowthStepsSection() {
-  const steps = [
-    {
-      n: "01",
-      title: "Sign up & go live",
-      body: "Create your account in a minute. In parallel, we handle all the customisation for you — you don't touch a thing.",
-      iconBg: "var(--indigo-050)",
-      numColor: "var(--indigo)",
-    },
-    {
-      n: "02",
-      title: "Growth strategy session",
-      body: "A focused session to co-create your growth strategy, set goals and markers, and design the plan to embed it.",
-      iconBg: "var(--pine-100)",
-      numColor: "var(--pine)",
-    },
-    {
-      n: "03",
-      title: "Monthly accountability",
-      body: "We meet to work active opportunities, review your pipeline, share learnings and stay on track. Your growth partner, on call.",
-      iconBg: "var(--lime-100)",
-      numColor: "var(--pine)",
-    },
-  ]
-  return (
-    <section className="section tint" id="how">
-      <div className="container">
-        <div className="section-head">
-          <span className="eyebrow">
-            <img className="star" src="/assets/logos/icon-fullcolour.svg" alt="" aria-hidden="true" />
-            Your journey
-          </span>
-          <h2 style={{ margin: "16px 0 0" }}>It&apos;s as easy as.</h2>
-        </div>
-        <div className="growth-why-grid growth-why-grid--three">
-          {steps.map((s) => (
-            <div key={s.n} className="growth-why-card">
-              <div
-                className="feature-ic"
-                style={{ background: s.iconBg, marginBottom: 16 }}
-                aria-hidden="true"
-              >
-                <span style={{ fontFamily: "var(--font-display)", fontSize: 18, fontWeight: 700, color: s.numColor, lineHeight: 1 }}>
-                  {s.n}
-                </span>
-              </div>
-              <h4>{s.title}</h4>
-              <p>{s.body}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  )
-}
-
 function FounderSection() {
   return (
     <section className="section">
@@ -383,7 +327,6 @@ export default function GrowthPage() {
         <FeelsLike />
         <FeaturesGridSection />
         <WhyTailwindSection />
-        <GrowthStepsSection />
         <FounderSection />
         <BottomCtaSection />
       </main>

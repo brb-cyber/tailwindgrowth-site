@@ -134,6 +134,12 @@ export default function TheSystemPage() {
 
         <section className="growth-journey section" id="features">
           <div className="container">
+            <div className="section-head">
+              <h2 className="disp">Meet the Tailwind platform.</h2>
+              <p>
+                It&apos;s purpose-built to help B2B founders win more work, and it gives you 24/7 access to me. It knows your pipeline, tells you what to focus on today and takes care of the admin, while you keep working the way you do now.
+              </p>
+            </div>
             <FeatureJourney items={ITEMS} headingLevel="h2" />
           </div>
         </section>
@@ -149,7 +155,7 @@ export default function TheSystemPage() {
               ))}
             </ul>
             <p className="ways-note">
-              The Claude connector is included in every plan. You&apos;ll need your own paid Claude plan.
+              The Claude connector is included in every plan.
             </p>
           </div>
         </section>

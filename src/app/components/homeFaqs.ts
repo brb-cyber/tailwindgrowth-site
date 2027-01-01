@@ -12,7 +12,7 @@ export const HOME_FAQS = [
   },
   {
     q: "What are the three ways to work together?",
-    a: "Done by you is a growth strategy and a monthly check-in. Done with you adds skills built for your business, and Baidy on call. Done for you adds hands-on work and extra sales and commercial capacity. The Tailwind platform is included in all three, and you can move between them or add a project.",
+    a: "Done by you is a growth strategy and a monthly check-in. Done with you adds AI set up to do your repeat jobs, and Baidy on call. Done for you adds hands-on work and extra sales and commercial capacity. The Tailwind platform is included in all three, and you can move between them or add a project.",
   },
   {
     q: "How do I grow my professional services business without hiring more staff?",
